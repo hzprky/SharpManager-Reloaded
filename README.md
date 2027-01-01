@@ -131,6 +131,15 @@ the connection line in the log of the app shows the value (`leader 2s`, or for e
 
 The documentation is in English. Only a few comments in the older measurement logs in `docs/measurements` are still German; they are records of the development and are not translated.
 
+## Acknowledgements
+
+SharpManager Reloaded builds on the work of others. Many thanks to:
+
+- **Wayne Venables** (Codaris Computing) for SharpManager, the original application, the protocol and the Arduino firmware that everything here grew from (https://github.com/codaris/SharpManager).
+- **Philippe Cavenel** for SharpManager-Updated: the macOS application, the continuous cassette stream of the firmware and the Linux port (https://github.com/PhilippeCavenel/SharpManager-Updated), and for his generous permission to build on it.
+- **Martin Erzberger** for the Calc-U documentation of the CE-140F, which was a reference for the disk emulation (https://github.com/tinue).
+- **The authors of the PocketTools** (Joachim Bohs, Norbert Roll, Manfred Nosswitz, Olivier De Smet, Torsten Muecker, Robert van Engelen and others) for bas2img, bin2wav and wav2bin.
+
 ## License
 
 SharpManager Reloaded is licensed under the **Apache License, Version 2.0** (`LICENSE`). Copyright 2026-2027 Christian Becker.
@@ -138,4 +147,4 @@ It is derived from SharpManager (Copyright 2024 Wayne Venables / Codaris Computi
 SharpManager-Updated (Copyright 2026 Philippe Cavenel, published here under the Apache License 2.0 with his permission,
 https://github.com/PhilippeCavenel/SharpManager-Updated). `NOTICE` lists the origin and the changes. The PocketTools converters in `linux/PocketTools` are
 unchanged third-party programs under the GNU Lesser General Public License (`linux/PocketTools/COPYING.LESSER`, `linux/PocketTools/NOTICE.txt`).
-Programs of third parties and the manuals of Sharp are not part of this package. Pointers: the game Queen's Quest by Patrick Zumstein ([github.com/paz71](https://github.com/paz71)) and the Calc-U documentation of the CE-140F by Martin Erzberger ([github.com/tinue](https://github.com/tinue)), which this project used as a reference.
+Programs of third parties and the manuals of Sharp are not part of this package. The Calc-U documentation of the CE-140F by Martin Erzberger ([github.com/tinue](https://github.com/tinue)) was used as a reference.
