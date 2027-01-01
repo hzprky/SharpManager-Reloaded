@@ -1,0 +1,78 @@
+Problems found in gamma/candidate and solutions
+
+C2
+07.01.2015	last improve of new series end of transmission, seldom hangs
+
+C3
+07.03.2015	shell specific output for help
+
+C4
+
+209 Beta
+
+07.06.2015	type DEF Keys, file A3 of PC-1500 series
+18.06.2015	file name with placeholder for special chars
+22.06.2015	SuperTape format, tested with PC-1500(A)
+27.06.2015	more super tape formats, optimised wave forms
+22.07.2015	Quick-Tape (BAS, BIN, RSV - no Data)
+11.11.2015	Runtime error 5 with 64bit systems solved
+18.11.2015	-m Read many params, type and header variables from a CFG file
+
+209 Gamma
+06.03.2019	No changes from 209 RC1
+13.03.2019	parameter -e for end mark
+24.03.2019	Coordinate between command line parameters and the parameter file
+10.04.2019	Checks for double precision data
+08.05.2019	Compiler warnings, default ST entry address
+20.06.2019	default Sharp name for Linux/OSX and check for tap file name, 
+            cspeed Tol.
+29.07.2019	PC-E500M2, conditional compilation Linux
+30.08.2019      Path length
+30.09.2019	type asm, 850V, line counter
+06.10.2019	for ihx read hex2bin > output Lowest address
+27.11.2019      --type=i16 PC-1600 Image with file header
+04.01.2020	volume increased for CE-121, signal form for PC-1500 44,1 kHz
+01.04.2020	Sharp file name of the CFG file with highest priority
+21.10.2020      PC-1100 group New, write Database Memos
+26.10.2020      PC-1445 CASL
+04.11.2020	PC-1150 CLOAD MEM data and tables
+11.11.2020	PC-1440 CAP-X, compatibility and warnings
+30.12.2020	warnings
+
+211 Beta
+21.02.2021      Standard sample rate: 48 kHz / 44.1 kHz without -l2, 
+		PC-1234 Improved true-to-original signal for sample rates of 48 kHz
+22.02.2021      PC-E/G/16 optimized 48 kHz wave forms, 
+		--device=125 for louder signal with CE-125
+26.02.2021      PC-1500/1211 longer silence at the end, shutdown, 
+        improved signal for PC-1500, 
+		louder signal with CE-121 (-dMAX)
+		shutdown and long silence at the end
+15.03.2021	Shutdown different forms --device= max | inx | inv | std0...2
+05.04.2021	-l 0x100 add sync at the end of the wave file (act against faders)
+     -l 0x2000 shorten the end of the wave file (you have to add your own end)
+
+211 Gamma	for Pocket Tools 2.1
+19.04.2021	corrected stop bits for new/ext series, 
+            more sync of extended series at the end
+29.04.2021	c1a: Messages, type detection priority, 
+                DATA EOF calculation, 1500ST End,
+                Old EOF MODEs_Bxx_2, syncs with -L SYNCL_STD,
+				all modes of PC-1234 series stop bits, 
+                bitMirroring: Phasing depends on the PC and (more) device(s)
+04.05.2021	1500QT1 Quick Tape 1 
+           	(Quick Tape with standard header, BAS, BIN-no flags), QT waveform
+07.06.2021	Write --khx files for DSave-30U
+23.06.2021	khx files -l 0x400 for DLoad ver1.4, HTerm, more jap. models
+16.07.2021      --khx khx_ver, Synchronisations (also multi data variables) for khx files 
+21.07.2021	--khx hex files also with series unsupported for DLoad
+09.08.2021	-dINV parameter default setting for PC-E500 series,
+		-k -o dummy options
+15.08.2021	PC-1246DB MEM, waveform
+16.08.2021	added parameter --waveform 1-3 as debug and older or rectangle
+		waveforms 4,(5) 48/44,1 kHz
+17.08.2021 	precise speed waveform=5 for 1600, G800, PC-E500: 88,2 kHz
+23.08.2021 	96 kHz waveform=6 for all Series (only minor effects)
+
+14.10.2022	Bin2Wav --pc=1401 writes wav files like PC-1401 v1, less stop bits
+18.10.2022	Default settings for PC-1401V2 and derivative models

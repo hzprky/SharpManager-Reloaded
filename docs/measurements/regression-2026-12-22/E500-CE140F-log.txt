@@ -1,0 +1,1140 @@
+SharpManager Reloaded 0.9.0, package 2026-12-21_04
+Pocket computer: PC-E500
+Note: The PC-E500 uses a different cassette format that the firmware does not support yet. Only the disk emulation (CE-140F) and printing (LLIST, LPRINT) work with it.
+SYN 1: 16
+Synchronized on attempt 1
+Connected: Sharp Arduino Driver 1.3 - leader 2s - continuous stream V5 - guard 64 - print raw - tape header 10/19
+FILES
+LOAD "FILEFUNC.BAS"
+Device select: 0x41
+Disk command (18 bytes): 03 58 3A 46 49 4C 45 54 45 53 54 2E 44 41 54 01 02 FF
+Disk Command #03 
+OPEN "FILETEST.DAT" FOR INPUT AS #2
+Device select: 0x0F
+Device select: 0x20
+Print code: 0x0F
+Device select: 0x20
+Print code: 0x56
+Print code: 0x61
+Print code: 0x6C
+Print code: 0x75
+Print code: 0x65
+Print code: 0x73
+Print code: 0x20
+Print code: 0x62
+Print code: 0x65
+Print code: 0x66
+Print code: 0x6F
+Print code: 0x72
+Print code: 0x65
+Print code: 0x20
+Print code: 0x49
+Print code: 0x4E
+Print code: 0x50
+Print code: 0x55
+Print code: 0x54
+Print code: 0x23
+Print code: 0x20
+Print code: 0x20
+Print code: 0x20
+Print code: 0x20
+Print code: 0x0D
+Print code: 0x0E
+Device select: 0x41
+Disk command (3 bytes): 1A 02 1C
+Disk Command #1A 
+EOF(#2) = 0
+Device select: 0x20
+Print code: 0x45
+Print code: 0x30
+Print code: 0x46
+Print code: 0x3D
+Print code: 0x20
+Print code: 0xF0
+Print code: 0x20
+Print code: 0x20
+Print code: 0x20
+Print code: 0x20
+Print code: 0x20
+Print code: 0x20
+Print code: 0x20
+Print code: 0x20
+Print code: 0x20
+Print code: 0x20
+Print code: 0x20
+Print code: 0x20
+Print code: 0x20
+Print code: 0x20
+Print code: 0x20
+Print code: 0x20
+Print code: 0x20
+Print code: 0x20
+Print code: 0x0D
+Print code: 0x0E
+Device select: 0x41
+Disk command (3 bytes): 1C 02 1E
+Disk Command #1C 
+LOC(#2) = 1 (position 0, reply format 1)
+Device select: 0x20
+Print code: 0x4C
+Print code: 0x30
+Print code: 0x43
+Print code: 0x3D
+Print code: 0x20
+Print code: 0x31
+Print code: 0x20
+Print code: 0x20
+Print code: 0x20
+Print code: 0x20
+Print code: 0x20
+Print code: 0x20
+Print code: 0x20
+Print code: 0x20
+Print code: 0x20
+Print code: 0x20
+Print code: 0x20
+Print code: 0x20
+Print code: 0x20
+Print code: 0x20
+Print code: 0x20
+Print code: 0x20
+Print code: 0x20
+Print code: 0x20
+Print code: 0x0D
+Print code: 0x0E
+Device select: 0x41
+Disk command (3 bytes): 1B 02 1D
+Disk Command #1B 
+LOF(#2) = 98
+Device select: 0x20
+Print code: 0x4C
+Print code: 0x30
+Print code: 0x46
+Print code: 0x3D
+Print code: 0x20
+Print code: 0x39
+Print code: 0x38
+Print code: 0x20
+Print code: 0x20
+Print code: 0x20
+Print code: 0x20
+Print code: 0x20
+Print code: 0x20
+Print code: 0x20
+Print code: 0x20
+Print code: 0x20
+Print code: 0x20
+Print code: 0x20
+Print code: 0x20
+Print code: 0x20
+Print code: 0x20
+Print code: 0x20
+Print code: 0x20
+Print code: 0x20
+Print code: 0x0D
+Print code: 0x0E
+Device select: 0x41
+Disk command (3 bytes): 13 02 15
+Disk Command #13 
+INPUT #2
+Device select: 0x41
+Disk command (3 bytes): 14 02 16
+Disk Command #14 
+INPUT #2
+Device select: 0x20
+Print code: 0x52
+Print code: 0x45
+Print code: 0x43
+Print code: 0x30
+Print code: 0x52
+Print code: 0x44
+Print code: 0x20
+Print code: 0x20
+Print code: 0x31
+Print code: 0x2E
+Print code: 0x20
+Print code: 0x20
+Print code: 0x20
+Print code: 0x20
+Print code: 0x20
+Print code: 0x20
+Print code: 0x20
+Print code: 0x20
+Print code: 0x20
+Print code: 0x20
+Print code: 0x20
+Print code: 0x20
+Print code: 0x20
+Print code: 0x20
+Print code: 0x0D
+Print code: 0x0E
+Device select: 0x20
+Print code: 0x20
+Print code: 0x31
+Print code: 0x2E
+Print code: 0x20
+Print code: 0x20
+Print code: 0x20
+Print code: 0x20
+Print code: 0x20
+Print code: 0x20
+Print code: 0x20
+Print code: 0x20
+Print code: 0x20
+Print code: 0x20
+Print code: 0x20
+Print code: 0x20
+Print code: 0x20
+Print code: 0x20
+Print code: 0x20
+Print code: 0x20
+Print code: 0x20
+Print code: 0x20
+Print code: 0x20
+Print code: 0x20
+Print code: 0x20
+Print code: 0x0D
+Print code: 0x0E
+Device select: 0x41
+Disk command (3 bytes): 1C 02 1E
+Disk Command #1C 
+LOC(#2) = 1 (position 19, reply format 1)
+Device select: 0x41
+Disk command (3 bytes): 1A 02 1C
+Disk Command #1A 
+EOF(#2) = 0
+Device select: 0x20
+Print code: 0x4C
+Print code: 0x30
+Print code: 0x43
+Print code: 0x3D
+Print code: 0x20
+Print code: 0x31
+Print code: 0x20
+Print code: 0x20
+Print code: 0x45
+Print code: 0x30
+Print code: 0x46
+Print code: 0x3D
+Print code: 0x20
+Print code: 0xF0
+Print code: 0x20
+Print code: 0x20
+Print code: 0x20
+Print code: 0x20
+Print code: 0x20
+Print code: 0x20
+Print code: 0x20
+Print code: 0x20
+Print code: 0x20
+Print code: 0x20
+Print code: 0x0D
+Print code: 0x0E
+Device select: 0x41
+Disk command (3 bytes): 13 02 15
+Disk Command #13 
+INPUT #2
+Device select: 0x41
+Disk command (3 bytes): 14 02 16
+Disk Command #14 
+INPUT #2
+Device select: 0x20
+Print code: 0x52
+Print code: 0x45
+Print code: 0x43
+Print code: 0x30
+Print code: 0x52
+Print code: 0x44
+Print code: 0x20
+Print code: 0x20
+Print code: 0x32
+Print code: 0x2E
+Print code: 0x20
+Print code: 0x20
+Print code: 0x20
+Print code: 0x20
+Print code: 0x20
+Print code: 0x20
+Print code: 0x20
+Print code: 0x20
+Print code: 0x20
+Print code: 0x20
+Print code: 0x20
+Print code: 0x20
+Print code: 0x20
+Print code: 0x20
+Print code: 0x0D
+Print code: 0x0E
+Device select: 0x20
+Print code: 0x20
+Print code: 0x34
+Print code: 0x2E
+Print code: 0x20
+Print code: 0x20
+Print code: 0x20
+Print code: 0x20
+Print code: 0x20
+Print code: 0x20
+Print code: 0x20
+Print code: 0x20
+Print code: 0x20
+Print code: 0x20
+Print code: 0x20
+Print code: 0x20
+Print code: 0x20
+Print code: 0x20
+Print code: 0x20
+Print code: 0x20
+Print code: 0x20
+Print code: 0x20
+Print code: 0x20
+Print code: 0x20
+Print code: 0x20
+Print code: 0x0D
+Print code: 0x0E
+Device select: 0x41
+Disk command (3 bytes): 1C 02 1E
+Disk Command #1C 
+LOC(#2) = 1 (position 38, reply format 1)
+Device select: 0x41
+Disk command (3 bytes): 1A 02 1C
+Disk Command #1A 
+EOF(#2) = 0
+Device select: 0x20
+Print code: 0x4C
+Print code: 0x30
+Print code: 0x43
+Print code: 0x3D
+Print code: 0x20
+Print code: 0x31
+Print code: 0x20
+Print code: 0x20
+Print code: 0x45
+Print code: 0x30
+Print code: 0x46
+Print code: 0x3D
+Print code: 0x20
+Print code: 0xF0
+Print code: 0x20
+Print code: 0x20
+Print code: 0x20
+Print code: 0x20
+Print code: 0x20
+Print code: 0x20
+Print code: 0x20
+Print code: 0x20
+Print code: 0x20
+Print code: 0x20
+Print code: 0x0D
+Print code: 0x0E
+Device select: 0x41
+Disk command (3 bytes): 13 02 15
+Disk Command #13 
+INPUT #2
+Device select: 0x41
+Disk command (3 bytes): 14 02 16
+Disk Command #14 
+INPUT #2
+Device select: 0x20
+Print code: 0x52
+Print code: 0x45
+Print code: 0x43
+Print code: 0x30
+Print code: 0x52
+Print code: 0x44
+Print code: 0x20
+Print code: 0x20
+Print code: 0x33
+Print code: 0x2E
+Print code: 0x20
+Print code: 0x20
+Print code: 0x20
+Print code: 0x20
+Print code: 0x20
+Print code: 0x20
+Print code: 0x20
+Print code: 0x20
+Print code: 0x20
+Print code: 0x20
+Print code: 0x20
+Print code: 0x20
+Print code: 0x20
+Print code: 0x20
+Print code: 0x0D
+Print code: 0x0E
+Device select: 0x20
+Print code: 0x20
+Print code: 0x39
+Print code: 0x2E
+Print code: 0x20
+Print code: 0x20
+Print code: 0x20
+Print code: 0x20
+Print code: 0x20
+Print code: 0x20
+Print code: 0x20
+Print code: 0x20
+Print code: 0x20
+Print code: 0x20
+Print code: 0x20
+Print code: 0x20
+Print code: 0x20
+Print code: 0x20
+Print code: 0x20
+Print code: 0x20
+Print code: 0x20
+Print code: 0x20
+Print code: 0x20
+Print code: 0x20
+Print code: 0x20
+Print code: 0x0D
+Print code: 0x0E
+Device select: 0x41
+Disk command (3 bytes): 1C 02 1E
+Disk Command #1C 
+LOC(#2) = 1 (position 57, reply format 1)
+Device select: 0x41
+Disk command (3 bytes): 1A 02 1C
+Disk Command #1A 
+EOF(#2) = 0
+Device select: 0x20
+Print code: 0x4C
+Print code: 0x30
+Print code: 0x43
+Print code: 0x3D
+Print code: 0x20
+Print code: 0x31
+Print code: 0x20
+Print code: 0x20
+Print code: 0x45
+Print code: 0x30
+Print code: 0x46
+Print code: 0x3D
+Print code: 0x20
+Print code: 0xF0
+Print code: 0x20
+Print code: 0x20
+Print code: 0x20
+Print code: 0x20
+Print code: 0x20
+Print code: 0x20
+Print code: 0x20
+Print code: 0x20
+Print code: 0x20
+Print code: 0x20
+Print code: 0x0D
+Print code: 0x0E
+Device select: 0x41
+Disk command (3 bytes): 13 02 15
+Disk Command #13 
+INPUT #2
+Device select: 0x41
+Disk command (3 bytes): 14 02 16
+Disk Command #14 
+INPUT #2
+Device select: 0x20
+Print code: 0x52
+Print code: 0x45
+Print code: 0x43
+Print code: 0x30
+Print code: 0x52
+Print code: 0x44
+Print code: 0x20
+Print code: 0x20
+Print code: 0x34
+Print code: 0x2E
+Print code: 0x20
+Print code: 0x20
+Print code: 0x20
+Print code: 0x20
+Print code: 0x20
+Print code: 0x20
+Print code: 0x20
+Print code: 0x20
+Print code: 0x20
+Print code: 0x20
+Print code: 0x20
+Print code: 0x20
+Print code: 0x20
+Print code: 0x20
+Print code: 0x0D
+Print code: 0x0E
+Device select: 0x20
+Print code: 0x20
+Print code: 0x31
+Print code: 0x36
+Print code: 0x2E
+Print code: 0x20
+Print code: 0x20
+Print code: 0x20
+Print code: 0x20
+Print code: 0x20
+Print code: 0x20
+Print code: 0x20
+Print code: 0x20
+Print code: 0x20
+Print code: 0x20
+Print code: 0x20
+Print code: 0x20
+Print code: 0x20
+Print code: 0x20
+Print code: 0x20
+Print code: 0x20
+Print code: 0x20
+Print code: 0x20
+Print code: 0x20
+Print code: 0x20
+Print code: 0x0D
+Print code: 0x0E
+Device select: 0x41
+Disk command (3 bytes): 1C 02 1E
+Disk Command #1C 
+LOC(#2) = 1 (position 77, reply format 1)
+Device select: 0x41
+Disk command (3 bytes): 1A 02 1C
+Disk Command #1A 
+EOF(#2) = 0
+Device select: 0x20
+Print code: 0x4C
+Print code: 0x30
+Print code: 0x43
+Print code: 0x3D
+Print code: 0x20
+Print code: 0x31
+Print code: 0x20
+Print code: 0x20
+Print code: 0x45
+Print code: 0x30
+Print code: 0x46
+Print code: 0x3D
+Print code: 0x20
+Print code: 0xF0
+Print code: 0x20
+Print code: 0x20
+Print code: 0x20
+Print code: 0x20
+Print code: 0x20
+Print code: 0x20
+Print code: 0x20
+Print code: 0x20
+Print code: 0x20
+Print code: 0x20
+Print code: 0x0D
+Print code: 0x0E
+Device select: 0x41
+Disk command (3 bytes): 13 02 15
+Disk Command #13 
+INPUT #2
+Device select: 0x41
+Disk command (3 bytes): 14 02 16
+Disk Command #14 
+INPUT #2
+Device select: 0x20
+Print code: 0x52
+Print code: 0x45
+Print code: 0x43
+Print code: 0x30
+Print code: 0x52
+Print code: 0x44
+Print code: 0x20
+Print code: 0x20
+Print code: 0x35
+Print code: 0x2E
+Print code: 0x20
+Print code: 0x20
+Print code: 0x20
+Print code: 0x20
+Print code: 0x20
+Print code: 0x20
+Print code: 0x20
+Print code: 0x20
+Print code: 0x20
+Print code: 0x20
+Print code: 0x20
+Print code: 0x20
+Print code: 0x20
+Print code: 0x20
+Print code: 0x0D
+Print code: 0x0E
+Device select: 0x20
+Print code: 0x20
+Print code: 0x32
+Print code: 0x35
+Print code: 0x2E
+Print code: 0x20
+Print code: 0x20
+Print code: 0x20
+Print code: 0x20
+Print code: 0x20
+Print code: 0x20
+Print code: 0x20
+Print code: 0x20
+Print code: 0x20
+Print code: 0x20
+Print code: 0x20
+Print code: 0x20
+Print code: 0x20
+Print code: 0x20
+Print code: 0x20
+Print code: 0x20
+Print code: 0x20
+Print code: 0x20
+Print code: 0x20
+Print code: 0x20
+Print code: 0x0D
+Print code: 0x0E
+Device select: 0x41
+Disk command (3 bytes): 1C 02 1E
+Disk Command #1C 
+LOC(#2) = 1 (position 97, reply format 1)
+Device select: 0x41
+Disk command (3 bytes): 1A 02 1C
+Disk Command #1A 
+EOF(#2) = 1
+Device select: 0x20
+Print code: 0x4C
+Print code: 0x30
+Print code: 0x43
+Print code: 0x3D
+Print code: 0x20
+Print code: 0x31
+Print code: 0x20
+Print code: 0x20
+Print code: 0x45
+Print code: 0x30
+Print code: 0x46
+Print code: 0x3D
+Print code: 0x2D
+Print code: 0x31
+Print code: 0x20
+Print code: 0x20
+Print code: 0x20
+Print code: 0x20
+Print code: 0x20
+Print code: 0x20
+Print code: 0x20
+Print code: 0x20
+Print code: 0x20
+Print code: 0x20
+Print code: 0x0D
+Print code: 0x0E
+Device select: 0x41
+Disk command (3 bytes): 04 02 06
+Disk Command #04 
+CLOSE #02
+Device select: 0x20
+Print code: 0x44
+Print code: 0x6F
+Print code: 0x6E
+Print code: 0x65
+Print code: 0x20
+Print code: 0x74
+Print code: 0x65
+Print code: 0x73
+Print code: 0x74
+Print code: 0x69
+Print code: 0x6E
+Print code: 0x67
+Print code: 0x20
+Print code: 0x46
+Print code: 0x69
+Print code: 0x6C
+Print code: 0x65
+Print code: 0x46
+Print code: 0x75
+Print code: 0x6E
+Print code: 0x63
+Print code: 0x20
+Print code: 0x20
+Print code: 0x20
+Print code: 0x0D
+Print code: 0x0E
+Device select: 0x41
+Disk command (16 bytes): 0E 58 3A 46 49 4C 45 54 45 53 54 2E 42 41 53 04
+Disk Command #0E 
+LOAD "FILETEST.BAS"
+  /home/xian/Schreibtisch/SharpPockets/Tools/SharpManagerLinux/disk/FILETEST.BAS
+Device select: 0x41
+Disk command (3 bytes): 17 01 18
+Disk Command #17 
+Device select: 0x41
+Disk command (3 bytes): 12 01 13
+Disk Command #12 
+Load text file line
+Device select: 0x41
+Disk command (3 bytes): 12 01 13
+Disk Command #12 
+Load text file line
+Device select: 0x41
+Disk command (3 bytes): 12 01 13
+Disk Command #12 
+Load text file line
+Device select: 0x41
+Disk command (3 bytes): 12 01 13
+Disk Command #12 
+Load text file line
+Device select: 0x41
+Disk command (3 bytes): 12 01 13
+Disk Command #12 
+Load text file line
+Device select: 0x41
+Disk command (3 bytes): 12 01 13
+Disk Command #12 
+Load text file line
+Device select: 0x41
+Disk command (3 bytes): 12 01 13
+Disk Command #12 
+Load text file line
+Device select: 0x41
+Disk command (3 bytes): 12 01 13
+Disk Command #12 
+Load text file line
+Device select: 0x41
+Disk command (3 bytes): 12 01 13
+Disk Command #12 
+Load text file line
+Device select: 0x41
+Disk command (3 bytes): 12 01 13
+Disk Command #12 
+Load text file line
+Device select: 0x41
+Disk command (3 bytes): 12 01 13
+Disk Command #12 
+Load text file line
+Device select: 0x41
+Disk command (3 bytes): 12 01 13
+Disk Command #12 
+Load text file line
+Device select: 0x41
+Disk command (3 bytes): 12 01 13
+Disk Command #12 
+Load text file line
+Device select: 0x41
+Disk command (3 bytes): 12 01 13
+Disk Command #12 
+Load text file line
+Device select: 0x41
+Disk command (3 bytes): 12 01 13
+Disk Command #12 
+Load text file line
+Device select: 0x41
+Disk command (3 bytes): 12 01 13
+Disk Command #12 
+Load text file line
+Device select: 0x41
+Disk command (3 bytes): 12 01 13
+Disk Command #12 
+Load text file line
+Device select: 0x41
+Disk command (3 bytes): 12 01 13
+Disk Command #12 
+Load text file line
+Device select: 0x41
+Disk command (3 bytes): 12 01 13
+Disk Command #12 
+Load text file line
+Device select: 0x41
+Disk command (3 bytes): 12 01 13
+Disk Command #12 
+Load text file line
+Device select: 0x0F
+Device select: 0x20
+Print code: 0x0F
+Device select: 0x20
+Print code: 0x46
+Print code: 0x49
+Print code: 0x4C
+Print code: 0x45
+Print code: 0x20
+Print code: 0x54
+Print code: 0x45
+Print code: 0x53
+Print code: 0x54
+Print code: 0x20
+Print code: 0x53
+Print code: 0x54
+Print code: 0x41
+Print code: 0x52
+Print code: 0x54
+Print code: 0x20
+Print code: 0x20
+Print code: 0x20
+Print code: 0x20
+Print code: 0x20
+Print code: 0x20
+Print code: 0x20
+Print code: 0x20
+Print code: 0x20
+Print code: 0x0D
+Print code: 0x0E
+Device select: 0x41
+Disk command (18 bytes): 03 58 3A 46 49 4C 45 54 45 53 54 2E 44 41 54 02 02 00
+Disk Command #03 
+OPEN "FILETEST.DAT" FOR OUTPUT AS #2
+Device select: 0x41
+Disk command (3 bytes): 15 02 17
+Disk Command #15 
+PRINT #2
+Disk command (9 bytes): 52 45 43 4F 52 44 20 00 DF
+Device select: 0x41
+Disk command (3 bytes): 15 02 17
+Disk Command #15 
+PRINT #2
+Disk command (5 bytes): 20 31 20 00 71
+Device select: 0x41
+Disk command (3 bytes): 15 02 17
+Disk Command #15 
+PRINT #2
+Disk command (4 bytes): 0D 0A 00 17
+Device select: 0x41
+Disk command (3 bytes): 15 02 17
+Disk Command #15 
+PRINT #2
+Disk command (5 bytes): 20 31 20 00 71
+Device select: 0x41
+Disk command (3 bytes): 15 02 17
+Disk Command #15 
+PRINT #2
+Disk command (4 bytes): 0D 0A 00 17
+Device select: 0x41
+Disk command (3 bytes): 15 02 17
+Disk Command #15 
+PRINT #2
+Disk command (9 bytes): 52 45 43 4F 52 44 20 00 DF
+Device select: 0x41
+Disk command (3 bytes): 15 02 17
+Disk Command #15 
+PRINT #2
+Disk command (5 bytes): 20 32 20 00 72
+Device select: 0x41
+Disk command (3 bytes): 15 02 17
+Disk Command #15 
+PRINT #2
+Disk command (4 bytes): 0D 0A 00 17
+Device select: 0x41
+Disk command (3 bytes): 15 02 17
+Disk Command #15 
+PRINT #2
+Disk command (5 bytes): 20 34 20 00 74
+Device select: 0x41
+Disk command (3 bytes): 15 02 17
+Disk Command #15 
+PRINT #2
+Disk command (4 bytes): 0D 0A 00 17
+Device select: 0x41
+Disk command (3 bytes): 15 02 17
+Disk Command #15 
+PRINT #2
+Disk command (9 bytes): 52 45 43 4F 52 44 20 00 DF
+Device select: 0x41
+Disk command (3 bytes): 15 02 17
+Disk Command #15 
+PRINT #2
+Disk command (5 bytes): 20 33 20 00 73
+Device select: 0x41
+Disk command (3 bytes): 15 02 17
+Disk Command #15 
+PRINT #2
+Disk command (4 bytes): 0D 0A 00 17
+Device select: 0x41
+Disk command (3 bytes): 15 02 17
+Disk Command #15 
+PRINT #2
+Disk command (5 bytes): 20 39 20 00 79
+Device select: 0x41
+Disk command (3 bytes): 15 02 17
+Disk Command #15 
+PRINT #2
+Disk command (4 bytes): 0D 0A 00 17
+Device select: 0x41
+Disk command (3 bytes): 15 02 17
+Disk Command #15 
+PRINT #2
+Disk command (9 bytes): 52 45 43 4F 52 44 20 00 DF
+Device select: 0x41
+Disk command (3 bytes): 15 02 17
+Disk Command #15 
+PRINT #2
+Disk command (5 bytes): 20 34 20 00 74
+Device select: 0x41
+Disk command (3 bytes): 15 02 17
+Disk Command #15 
+PRINT #2
+Disk command (4 bytes): 0D 0A 00 17
+Device select: 0x41
+Disk command (3 bytes): 15 02 17
+Disk Command #15 
+PRINT #2
+Disk command (6 bytes): 20 31 36 20 00 A7
+Device select: 0x41
+Disk command (3 bytes): 15 02 17
+Disk Command #15 
+PRINT #2
+Disk command (4 bytes): 0D 0A 00 17
+Device select: 0x41
+Disk command (3 bytes): 15 02 17
+Disk Command #15 
+PRINT #2
+Disk command (9 bytes): 52 45 43 4F 52 44 20 00 DF
+Device select: 0x41
+Disk command (3 bytes): 15 02 17
+Disk Command #15 
+PRINT #2
+Disk command (5 bytes): 20 35 20 00 75
+Device select: 0x41
+Disk command (3 bytes): 15 02 17
+Disk Command #15 
+PRINT #2
+Disk command (4 bytes): 0D 0A 00 17
+Device select: 0x41
+Disk command (3 bytes): 15 02 17
+Disk Command #15 
+PRINT #2
+Disk command (6 bytes): 20 32 35 20 00 A7
+Device select: 0x41
+Disk command (3 bytes): 15 02 17
+Disk Command #15 
+PRINT #2
+Disk command (4 bytes): 0D 0A 00 17
+Device select: 0x41
+Disk command (3 bytes): 04 02 06
+Disk Command #04 
+CLOSE #02
+Device select: 0x20
+Print code: 0x57
+Print code: 0x52
+Print code: 0x49
+Print code: 0x54
+Print code: 0x54
+Print code: 0x45
+Print code: 0x4E
+Print code: 0x20
+Print code: 0x20
+Print code: 0x20
+Print code: 0x20
+Print code: 0x20
+Print code: 0x20
+Print code: 0x20
+Print code: 0x20
+Print code: 0x20
+Print code: 0x20
+Print code: 0x20
+Print code: 0x20
+Print code: 0x20
+Print code: 0x20
+Print code: 0x20
+Print code: 0x20
+Print code: 0x20
+Print code: 0x0D
+Print code: 0x0E
+Device select: 0x41
+Disk command (18 bytes): 03 58 3A 46 49 4C 45 54 45 53 54 2E 44 41 54 01 02 FF
+Disk Command #03 
+OPEN "FILETEST.DAT" FOR INPUT AS #2
+Device select: 0x41
+Disk command (3 bytes): 13 02 15
+Disk Command #13 
+INPUT #2
+Device select: 0x41
+Disk command (3 bytes): 14 02 16
+Disk Command #14 
+INPUT #2
+Device select: 0x20
+Print code: 0x52
+Print code: 0x45
+Print code: 0x43
+Print code: 0x30
+Print code: 0x52
+Print code: 0x44
+Print code: 0x20
+Print code: 0x20
+Print code: 0x31
+Print code: 0x20
+Print code: 0x20
+Print code: 0x20
+Print code: 0x31
+Print code: 0x20
+Print code: 0x20
+Print code: 0x20
+Print code: 0x20
+Print code: 0x20
+Print code: 0x20
+Print code: 0x20
+Print code: 0x20
+Print code: 0x20
+Print code: 0x20
+Print code: 0x20
+Print code: 0x0D
+Print code: 0x0E
+Device select: 0x41
+Disk command (3 bytes): 13 02 15
+Disk Command #13 
+INPUT #2
+Device select: 0x41
+Disk command (3 bytes): 14 02 16
+Disk Command #14 
+INPUT #2
+Device select: 0x20
+Print code: 0x52
+Print code: 0x45
+Print code: 0x43
+Print code: 0x30
+Print code: 0x52
+Print code: 0x44
+Print code: 0x20
+Print code: 0x20
+Print code: 0x32
+Print code: 0x20
+Print code: 0x20
+Print code: 0x20
+Print code: 0x34
+Print code: 0x20
+Print code: 0x20
+Print code: 0x20
+Print code: 0x20
+Print code: 0x20
+Print code: 0x20
+Print code: 0x20
+Print code: 0x20
+Print code: 0x20
+Print code: 0x20
+Print code: 0x20
+Print code: 0x0D
+Print code: 0x0E
+Device select: 0x41
+Disk command (3 bytes): 13 02 15
+Disk Command #13 
+INPUT #2
+Device select: 0x41
+Disk command (3 bytes): 14 02 16
+Disk Command #14 
+INPUT #2
+Device select: 0x20
+Print code: 0x52
+Print code: 0x45
+Print code: 0x43
+Print code: 0x30
+Print code: 0x52
+Print code: 0x44
+Print code: 0x20
+Print code: 0x20
+Print code: 0x33
+Print code: 0x20
+Print code: 0x20
+Print code: 0x20
+Print code: 0x39
+Print code: 0x20
+Print code: 0x20
+Print code: 0x20
+Print code: 0x20
+Print code: 0x20
+Print code: 0x20
+Print code: 0x20
+Print code: 0x20
+Print code: 0x20
+Print code: 0x20
+Print code: 0x20
+Print code: 0x0D
+Print code: 0x0E
+Device select: 0x41
+Disk command (3 bytes): 13 02 15
+Disk Command #13 
+INPUT #2
+Device select: 0x41
+Disk command (3 bytes): 14 02 16
+Disk Command #14 
+INPUT #2
+Device select: 0x20
+Print code: 0x52
+Print code: 0x45
+Print code: 0x43
+Print code: 0x30
+Print code: 0x52
+Print code: 0x44
+Print code: 0x20
+Print code: 0x20
+Print code: 0x34
+Print code: 0x20
+Print code: 0x20
+Print code: 0x20
+Print code: 0x31
+Print code: 0x36
+Print code: 0x20
+Print code: 0x20
+Print code: 0x20
+Print code: 0x20
+Print code: 0x20
+Print code: 0x20
+Print code: 0x20
+Print code: 0x20
+Print code: 0x20
+Print code: 0x20
+Print code: 0x0D
+Print code: 0x0E
+Device select: 0x41
+Disk command (3 bytes): 13 02 15
+Disk Command #13 
+INPUT #2
+Device select: 0x41
+Disk command (3 bytes): 14 02 16
+Disk Command #14 
+INPUT #2
+Device select: 0x20
+Print code: 0x52
+Print code: 0x45
+Print code: 0x43
+Print code: 0x30
+Print code: 0x52
+Print code: 0x44
+Print code: 0x20
+Print code: 0x20
+Print code: 0x35
+Print code: 0x20
+Print code: 0x20
+Print code: 0x20
+Print code: 0x32
+Print code: 0x35
+Print code: 0x20
+Print code: 0x20
+Print code: 0x20
+Print code: 0x20
+Print code: 0x20
+Print code: 0x20
+Print code: 0x20
+Print code: 0x20
+Print code: 0x20
+Print code: 0x20
+Print code: 0x0D
+Print code: 0x0E
+Device select: 0x41
+Disk command (3 bytes): 04 02 06
+Disk Command #04 
+CLOSE #02
+Device select: 0x20
+Print code: 0x46
+Print code: 0x49
+Print code: 0x4C
+Print code: 0x45
+Print code: 0x20
+Print code: 0x54
+Print code: 0x45
+Print code: 0x53
+Print code: 0x54
+Print code: 0x20
+Print code: 0x44
+Print code: 0x30
+Print code: 0x4E
+Print code: 0x45
+Print code: 0x20
+Print code: 0x20
+Print code: 0x20
+Print code: 0x20
+Print code: 0x20
+Print code: 0x20
+Print code: 0x20
+Print code: 0x20
+Print code: 0x20
+Print code: 0x20
+Print code: 0x0D
+Print code: 0x0E
+

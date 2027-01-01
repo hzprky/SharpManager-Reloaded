@@ -1,0 +1,10 @@
+Pocket Tools 2.1.1 c1d2 (21 October 2022), bundled unmodified: bas2img 6.1.1, bin2wav 2.1.1, wav2bin 2.1.1.
+Authors: see the header of each C source, the *_changes.txt files and the Pocket Tools manual
+(Joachim Bohs, Norbert Roll, Manfred Nosswitz, Olivier De Smet, Torsten Muecker, Robert van Engelen and others).
+License: GNU Lesser General Public License, see COPYING.LESSER, with the supplement quoted in the PrintVersion
+function of each source: the original authors must be named in the code and documentation, and the notice
+must not be removed.
+Upstream Pocket Tools: https://peil-partner.de/ifhe.de/sharp/ (offline since 2026; the sources come from the package
+"PocketTool 2.1.1.c1.d2" supplied by the user).
+Replaces the older version 6.0.0 / 2.0.0 / 2.0.0a from SharpPocketToolsGUI v1.4: bas2img 6.1.1 compiles the numbers and
+branch distances of the PC-E500 BASIC, so that a program sent by cassette runs without the detour via TEXT and BASIC.

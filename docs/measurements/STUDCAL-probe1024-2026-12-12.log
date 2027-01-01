@@ -1,0 +1,222 @@
+SYN 1: 16
+Synchronized on attempt 1
+Connected: Sharp Arduino Driver 1.3 - synchro 2s - flux continu V5 - garde 64 - print raw
+Device select: 0x41
+Disk command (16 bytes): 0E 58 3A 53 54 55 44 43 41 4C 20 2E 42 41 53 D4
+Disk Command #0E 
+LOAD "STUDCAL.BAS"
+  /home/xian/Schreibtisch/SharpPockets/Tools/SharpManagerLinux/disk/STUDCAL.BAS
+Device select: 0x41
+Disk command (3 bytes): 17 01 18
+Disk Command #17 
+Device select: 0x41
+Disk command (3 bytes): 12 01 13
+Disk Command #12 
+Load text file line
+Device select: 0x41
+Disk command (3 bytes): 12 01 13
+Disk Command #12 
+Load text file line
+Device select: 0x41
+Disk command (3 bytes): 12 01 13
+Disk Command #12 
+Load text file line
+Device select: 0x41
+Disk command (3 bytes): 12 01 13
+Disk Command #12 
+Load text file line
+Device select: 0x41
+Disk command (3 bytes): 12 01 13
+Disk Command #12 
+Load text file line
+Device select: 0x41
+Disk command (3 bytes): 12 01 13
+Disk Command #12 
+Load text file line
+Device select: 0x41
+Disk command (3 bytes): 12 01 13
+Disk Command #12 
+Load text file line
+Device select: 0x41
+Disk command (3 bytes): 12 01 13
+Disk Command #12 
+Load text file line
+Device select: 0x41
+Disk command (3 bytes): 12 01 13
+Disk Command #12 
+Load text file line
+Device select: 0x41
+Disk command (3 bytes): 12 01 13
+Disk Command #12 
+Load text file line
+Device select: 0x41
+Disk command (3 bytes): 12 01 13
+Disk Command #12 
+Load text file line
+Device select: 0x41
+Disk command (3 bytes): 12 01 13
+Disk Command #12 
+Load text file line
+Device select: 0x41
+Disk command (3 bytes): 12 01 13
+Disk Command #12 
+Load text file line
+Device select: 0x41
+Disk command (3 bytes): 12 01 13
+Disk Command #12 
+Load text file line
+Device select: 0x41
+Disk command (3 bytes): 12 01 13
+Disk Command #12 
+Load text file line
+Device select: 0x41
+Disk command (3 bytes): 12 01 13
+Disk Command #12 
+Load text file line
+Device select: 0x41
+Disk command (3 bytes): 12 01 13
+Disk Command #12 
+Load text file line
+Device select: 0x41
+Disk command (3 bytes): 12 01 13
+Disk Command #12 
+Load text file line
+Device select: 0x41
+Disk command (3 bytes): 12 01 13
+Disk Command #12 
+Load text file line
+Device select: 0x41
+Disk command (3 bytes): 12 01 13
+Disk Command #12 
+Load text file line
+Device select: 0x41
+Disk command (3 bytes): 12 01 13
+Disk Command #12 
+Load text file line
+Device select: 0x41
+Disk command (3 bytes): 12 01 13
+Disk Command #12 
+Load text file line
+Device select: 0x41
+Disk command (3 bytes): 12 01 13
+Disk Command #12 
+Load text file line
+Device select: 0x41
+Disk command (3 bytes): 12 01 13
+Disk Command #12 
+Load text file line
+Device select: 0x41
+Disk command (3 bytes): 12 01 13
+Disk Command #12 
+Load text file line
+Device select: 0x41
+Disk command (3 bytes): 12 01 13
+Disk Command #12 
+Load text file line
+Device select: 0x41
+Disk command (3 bytes): 12 01 13
+Disk Command #12 
+Load text file line
+Device select: 0x41
+Disk command (3 bytes): 12 01 13
+Disk Command #12 
+Load text file line
+Device select: 0x41
+Disk command (3 bytes): 12 01 13
+Disk Command #12 
+Load text file line
+Device select: 0x41
+Disk command (3 bytes): 12 01 13
+Disk Command #12 
+Load text file line
+Device select: 0x41
+Disk command (3 bytes): 12 01 13
+Disk Command #12 
+Load text file line
+Device select: 0x41
+Disk command (3 bytes): 12 01 13
+Disk Command #12 
+Load text file line
+Device select: 0x41
+Disk command (3 bytes): 12 01 13
+Disk Command #12 
+Load text file line
+Device select: 0x41
+Disk command (3 bytes): 12 01 13
+Disk Command #12 
+Load text file line
+Device select: 0x41
+Disk command (3 bytes): 12 01 13
+Disk Command #12 
+Load text file line
+Device select: 0x41
+Disk command (3 bytes): 12 01 13
+Disk Command #12 
+Load text file line
+Device select: 0x0F
+Device select: 0x20
+Print code: 0x0F
+Device select: 0x41
+Disk command (3 bytes): 04 FF 03
+Disk Command #04 
+CLOSE <All>
+Device select: 0x41
+Disk command (18 bytes): 03 58 3A 44 41 54 41 31 20 20 20 2E 20 20 20 02 02 D2
+Disk Command #03 
+OPEN "DATA1" FOR OUTPUT AS #2
+Device select: 0x41
+Disk command (3 bytes): 15 02 17
+Disk Command #15 
+PRINT #2
+Disk command (38 bytes): 20 30 2E 20 0D 0A 20 31 2E 20 0D 0A 20 32 2E 20 0D 0A 20 33 2E 20 0D 0A 20 34 2E 20 0D 0A 20 35 2E 20 0D 0A 00 4D
+Device select: 0x41
+Disk command (3 bytes): 04 FF 03
+Disk Command #04 
+CLOSE <All>
+Device select: 0x41
+Disk command (3 bytes): 04 FF 03
+Disk Command #04 
+CLOSE <All>
+Device select: 0x0F
+Device select: 0x20
+Print code: 0x0F
+Device select: 0x41
+Disk command (3 bytes): 04 FF 03
+Disk Command #04 
+CLOSE <All>
+Device select: 0x41
+Disk command (18 bytes): 03 58 3A 44 41 54 41 32 20 20 20 2E 20 20 20 02 02 D3
+Disk Command #03 
+OPEN "DATA2" FOR OUTPUT AS #2
+Device select: 0x41
+Disk command (3 bytes): 15 02 17
+Disk Command #15 
+PRINT #2
+Disk command (39 bytes): 20 30 2E 20 0D 0A 20 36 2E 20 0D 0A 20 37 2E 20 0D 0A 20 38 2E 20 0D 0A 20 39 2E 20 0D 0A 20 31 30 2E 20 0D 0A 00 8D
+Device select: 0x41
+Disk command (3 bytes): 04 FF 03
+Disk Command #04 
+CLOSE <All>
+Device select: 0x41
+Disk command (3 bytes): 04 FF 03
+Disk Command #04 
+CLOSE <All>
+Device select: 0x0F
+Device select: 0x20
+Print code: 0x0F
+Device select: 0x41
+Disk command (18 bytes): 03 58 3A 44 41 54 41 31 20 20 20 2E 20 20 20 01 02 D1
+Disk Command #03 
+OPEN "DATA1" FOR INPUT AS #2
+Device select: 0x41
+Disk command (3 bytes): 20 02 22
+Disk Command #20 
+INPUT #2 (array)
+INPUT #2 (array) probe: the reply is padded from 40 to 1024 bytes
+ERROR: Arduino error 1
+Disconnected
+Connection lost. Trying to reconnect automatically (press Disconnect to stop)…
+SYN 1: 16
+Synchronized on attempt 1
+Connected: Sharp Arduino Driver 1.3 - synchro 2s - flux continu V5 - garde 64 - print raw
+

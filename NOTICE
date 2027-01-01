@@ -1,0 +1,35 @@
+SharpManager Reloaded
+Copyright 2026-2027 Christian Becker (Xian)
+
+SharpManager Reloaded is licensed under the Apache License, Version 2.0 (see LICENSE).
+Project page: https://github.com/hzprky/SharpManager-Reloaded
+
+It is derived from the following works. Their copyright notices are kept in the source files.
+
+1. SharpManager
+   Copyright 2024 Wayne Venables / Codaris Computing
+   https://github.com/codaris/SharpManager
+   Apache License, Version 2.0 (see linux/LICENSE-SharpManager.txt).
+   Used: the serial protocol with the Arduino, the Arduino firmware, and the CE-140F emulation (ce140f.py is a port of CE140F.cs).
+
+2. SharpManager-Updated
+   Copyright 2026 Philippe Cavenel
+   https://github.com/PhilippeCavenel/SharpManager-Updated
+   Used: the macOS V5.2 application and protocol code, the Linux port, and the changes of the Arduino firmware (continuous cassette stream).
+   Philippe Cavenel gave his written permission on 1 January 2027 to use, modify, distribute and publish all his own contributions to
+   SharpManager-Updated under the Apache License 2.0, retaining his copyright and attribution.
+
+Changes made in SharpManager Reloaded (a summary; the history is in CHANGELOG.md and docs/):
+- a new user interface with a dark and a light theme, a menu, an About window and a status bar;
+- many pocket computer models, the cassette of the PC-E500 and PC-E220, machine code (CLOAD M) and text files;
+- the CE-140F disk emulation with a folder of the PC, measured against a real CE-140F;
+- changes of the Arduino firmware (E series cassette, tape header length, diagnostics) and a ready-made .hex file;
+- tests, installation scripts and documentation.
+
+Third-party components that are not covered by the Apache License:
+- PocketTools 2.1.1 c1d2 (bas2img, bin2wav, wav2bin), in linux/PocketTools. GNU Lesser General Public License, see linux/PocketTools/COPYING.LESSER
+  and linux/PocketTools/NOTICE.txt (authors and supplement). The sources are unchanged. SharpManager Reloaded only starts them as separate programs.
+
+Not included in this package: Queen's Quest (Patrick Zumstein, https://github.com/paz71), the Calc-U documentation of the CE-140F (Martin Erzberger, https://github.com/tinue) and other programs of third parties, the manuals of Sharp, the Windows version of SharpManager.
+
+This NOTICE does not change the license of any component.

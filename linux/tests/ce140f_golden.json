@@ -1,0 +1,480 @@
+{
+ "disk_free_and_one_file": {
+  "files": {
+   "A.TXT": "48454c4c4f0d0a574f524c440d0a4c415354"
+  },
+  "frames": [
+   "1d011e",
+   "0505",
+   "0606",
+   "0606",
+   "0707",
+   "0707"
+  ],
+  "replies": [
+   {
+    "reply": "00e8fd00e5",
+    "capture": false
+   },
+   {
+    "reply": "000101",
+    "capture": false
+   },
+   {
+    "reply": "00583a41202020202020202e5458542001",
+    "capture": false
+   },
+   {
+    "reply": "00583a41202020202020202e5458542001",
+    "capture": false
+   },
+   {
+    "reply": "00583a41202020202020202e5458542001",
+    "capture": false
+   },
+   {
+    "reply": "00583a41202020202020202e5458542001",
+    "capture": false
+   }
+  ],
+  "logs": [
+   "DSKF(1) = 65,000",
+   "FILES",
+   "FILES <Next>",
+   "FILES <Next>",
+   "FILES <Previous>",
+   "FILES <Previous>"
+  ],
+  "files_after": {
+   "A.TXT": "48454c4c4f0d0a574f524c440d0a4c415354"
+  }
+ },
+ "no_files": {
+  "files": {},
+  "frames": [
+   "0505",
+   "0606",
+   "0707"
+  ],
+  "replies": [
+   {
+    "reply": "000000",
+    "capture": false
+   },
+   {
+    "reply": "ff00",
+    "capture": false
+   },
+   {
+    "reply": "ff00",
+    "capture": false
+   }
+  ],
+  "logs": [
+   "FILES",
+   "FILES <Next>",
+   "FILES <Previous>"
+  ],
+  "files_after": {}
+ },
+ "load_text_lines": {
+  "files": {
+   "TEXT.TXT": "48454c4c4f0d0a574f524c440d0a4c415354"
+  },
+  "frames": [
+   "0e000054455854202020202e54585401",
+   "1212",
+   "1212",
+   "1212",
+   "1212",
+   "1212"
+  ],
+  "replies": [
+   {
+    "reply": "002012000032",
+    "capture": false
+   },
+   {
+    "reply": "0048454c4c4f0d8100",
+    "capture": false
+   },
+   {
+    "reply": "00574f524c440d9500",
+    "capture": false
+   },
+   {
+    "reply": "004c4153541a4e00",
+    "capture": false
+   },
+   {
+    "reply": "001a1a00",
+    "capture": false
+   },
+   {
+    "reply": "001a1a00",
+    "capture": false
+   }
+  ],
+  "logs": [
+   "LOAD \"TEXT.TXT\""
+  ],
+  "files_after": {
+   "TEXT.TXT": "48454c4c4f0d0a574f524c440d0a4c415354"
+  }
+ },
+ "load_bytes": {
+  "files": {
+   "SMALL.BIN": "0102ff00"
+  },
+  "frames": [
+   "0e0000534d414c4c2020202e42494eee",
+   "1717",
+   "1717",
+   "1717",
+   "1717",
+   "1717",
+   "1717"
+  ],
+  "replies": [
+   {
+    "reply": "002004000024",
+    "capture": false
+   },
+   {
+    "reply": "000101",
+    "capture": false
+   },
+   {
+    "reply": "000202",
+    "capture": false
+   },
+   {
+    "reply": "00ffff",
+    "capture": false
+   },
+   {
+    "reply": "000000",
+    "capture": false
+   },
+   {
+    "reply": "ff00",
+    "capture": false
+   },
+   {
+    "reply": "ff00",
+    "capture": false
+   }
+  ],
+  "logs": [
+   "LOAD \"SMALL.BIN\""
+  ],
+  "files_after": {
+   "SMALL.BIN": "0102ff00"
+  }
+ },
+ "load_binary": {
+  "files": {
+   "DATA.BIN": "030a11181f262d343b424950575e656c737a81888f969da4abb2b9c0c7ced5dce3eaf1f8ff060d141b222930373e454c535a61686f767d848b9299a0a7aeb5bcc3cad1d8dfe6edf4fb020910171e252c333a41484f565d646b727980878e959ca3aab1b8bfc6cdd4dbe2e9f0f7fe050c131a21282f363d444b525960676e757c838a91989fa6adb4bbc2c9d0d7dee5ecf3fa01080f161d242b323940474e555c636a71787f868d949ba2a9b0b7bec5ccd3dae1e8eff6fd040b121920272e353c434a51585f666d747b828990979ea5acb3bac1c8cfd6dde4ebf2f900070e151c232a31383f464d545b626970777e858c939aa1a8afb6bdc4cbd2d9e0e7eef5fc030a11181f262d343b424950575e656c737a81888f969da4abb2b9c0c7ced5dce3eaf1f8ff060d141b222930373e454c535a61686f767d848b9299a0a7aeb5bcc3cad1d8dfe6edf4fb020910171e252c333a41484f565d646b727980878e959ca3aab1b8bfc6cdd4dbe2e9f0f7fe050c131a21282f363d444b525960676e757c838a91989fa6adb4bbc2c9d0d7dee5ecf3fa01080f161d242b323940474e555c636a71787f868d949ba2a9b0b7bec5ccd3dae1e8eff6fd040b121920272e353c434a51585f666d747b828990979ea5acb3bac1c8cfd6dde4ebf2f900070e151c232a31383f464d545b626970777e858c939aa1a8afb6bdc4cbd2d9e0e7eef5fc030a11181f262d343b424950575e656c737a81888f969da4abb2b9c0c7ced5dce3eaf1f8ff060d141b222930373e454c535a61686f767d848b9299a0a7aeb5bcc3cad1d8dfe6edf4fb020910171e252c333a41484f565d64"
+  },
+  "frames": [
+   "0e000044415441202020202e42494eaf",
+   "0f0f"
+  ],
+  "replies": [
+   {
+    "reply": "00205802007a",
+    "capture": false
+   },
+   {
+    "reply": "00030a11181f262d343b424950575e656c737a81888f969da4abb2b9c0c7ced5dce3eaf1f8ff060d141b222930373e454c535a61686f767d848b9299a0a7aeb5bcc3cad1d8dfe6edf4fb020910171e252c333a41484f565d646b727980878e959ca3aab1b8bfc6cdd4dbe2e9f0f7fe050c131a21282f363d444b525960676e757c838a91989fa6adb4bbc2c9d0d7dee5ecf3fa01080f161d242b323940474e555c636a71787f868d949ba2a9b0b7bec5ccd3dae1e8eff6fd040b121920272e353c434a51585f666d747b828990979ea5acb3bac1c8cfd6dde4ebf2f900070e151c232a31383f464d545b626970777e858c939aa1a8afb6bdc4cbd2d9e0e7eef5fc80030a11181f262d343b424950575e656c737a81888f969da4abb2b9c0c7ced5dce3eaf1f8ff060d141b222930373e454c535a61686f767d848b9299a0a7aeb5bcc3cad1d8dfe6edf4fb020910171e252c333a41484f565d646b727980878e959ca3aab1b8bfc6cdd4dbe2e9f0f7fe050c131a21282f363d444b525960676e757c838a91989fa6adb4bbc2c9d0d7dee5ecf3fa01080f161d242b323940474e555c636a71787f868d949ba2a9b0b7bec5ccd3dae1e8eff6fd040b121920272e353c434a51585f666d747b828990979ea5acb3bac1c8cfd6dde4ebf2f900070e151c232a31383f464d545b626970777e858c939aa1a8afb6bdc4cbd2d9e0e7eef5fc80030a11181f262d343b424950575e656c737a81888f969da4abb2b9c0c7ced5dce3eaf1f8ff060d141b222930373e454c535a61686f767d848b9299a0a7aeb5bcc3cad1d8dfe6edf4fb020910171e252c333a41484f565d64b400",
+    "capture": false
+   }
+  ],
+  "logs": [
+   "LOAD \"DATA.BIN\""
+  ],
+  "files_after": {
+   "DATA.BIN": "030a11181f262d343b424950575e656c737a81888f969da4abb2b9c0c7ced5dce3eaf1f8ff060d141b222930373e454c535a61686f767d848b9299a0a7aeb5bcc3cad1d8dfe6edf4fb020910171e252c333a41484f565d646b727980878e959ca3aab1b8bfc6cdd4dbe2e9f0f7fe050c131a21282f363d444b525960676e757c838a91989fa6adb4bbc2c9d0d7dee5ecf3fa01080f161d242b323940474e555c636a71787f868d949ba2a9b0b7bec5ccd3dae1e8eff6fd040b121920272e353c434a51585f666d747b828990979ea5acb3bac1c8cfd6dde4ebf2f900070e151c232a31383f464d545b626970777e858c939aa1a8afb6bdc4cbd2d9e0e7eef5fc030a11181f262d343b424950575e656c737a81888f969da4abb2b9c0c7ced5dce3eaf1f8ff060d141b222930373e454c535a61686f767d848b9299a0a7aeb5bcc3cad1d8dfe6edf4fb020910171e252c333a41484f565d646b727980878e959ca3aab1b8bfc6cdd4dbe2e9f0f7fe050c131a21282f363d444b525960676e757c838a91989fa6adb4bbc2c9d0d7dee5ecf3fa01080f161d242b323940474e555c636a71787f868d949ba2a9b0b7bec5ccd3dae1e8eff6fd040b121920272e353c434a51585f666d747b828990979ea5acb3bac1c8cfd6dde4ebf2f900070e151c232a31383f464d545b626970777e858c939aa1a8afb6bdc4cbd2d9e0e7eef5fc030a11181f262d343b424950575e656c737a81888f969da4abb2b9c0c7ced5dce3eaf1f8ff060d141b222930373e454c535a61686f767d848b9299a0a7aeb5bcc3cad1d8dfe6edf4fb020910171e252c333a41484f565d64"
+  }
+ },
+ "save_text": {
+  "files": {},
+  "frames": [
+   "1000004e455720202020202e545854c8",
+   "1616",
+   "4c494e45204f4e450d37",
+   "1616",
+   "4c494e452054574f0d4f",
+   "1616",
+   "1a1a"
+  ],
+  "replies": [
+   {
+    "reply": "00",
+    "capture": false
+   },
+   {
+    "reply": "00",
+    "capture": true
+   },
+   {
+    "reply": "00",
+    "capture": false
+   },
+   {
+    "reply": "00",
+    "capture": true
+   },
+   {
+    "reply": "00",
+    "capture": false
+   },
+   {
+    "reply": "00",
+    "capture": true
+   },
+   {
+    "reply": "00",
+    "capture": false
+   }
+  ],
+  "logs": [
+   "SAVE \"NEW.TXT\"",
+   "Done."
+  ],
+  "files_after": {
+   "NEW.TXT": "4c494e45204f4e450d4c494e452054574f0d"
+  }
+ },
+ "save_binary": {
+  "files": {},
+  "frames": [
+   "1000004e455742202020202e42494ec3",
+   "115802006b",
+   "030a11181f262d343b424950575e656c737a81888f969da4abb2b9c0c7ced5dce3eaf1f8ff060d141b222930373e454c535a61686f767d848b9299a0a7aeb5bcc3cad1d8dfe6edf4fb020910171e252c333a41484f565d646b727980878e959ca3aab1b8bfc6cdd4dbe2e9f0f7fe050c131a21282f363d444b525960676e757c838a91989fa6adb4bbc2c9d0d7dee5ecf3fa01080f161d242b323940474e555c636a71787f868d949ba2a9b0b7bec5ccd3dae1e8eff6fd040b121920272e353c434a51585f666d747b828990979ea5acb3bac1c8cfd6dde4ebf2f900070e151c232a31383f464d545b626970777e858c939aa1a8afb6bdc4cbd2d9e0e7eef5fc030a11181f262d343b424950575e656c737a81888f969da4abb2b9c0c7ced5dce3eaf1f8ff060d141b222930e2",
+   "373e454c535a61686f767d848b9299a0a7aeb5bcc3cad1d8dfe6edf4fb020910171e252c333a41484f565d646b727980878e959ca3aab1b8bfc6cdd4dbe2e9f0f7fe050c131a21282f363d444b525960676e757c838a91989fa6adb4bbc2c9d0d7dee5ecf3fa01080f161d242b323940474e555c636a71787f868d949ba2a9b0b7bec5ccd3dae1e8eff6fd040b121920272e353c434a51585f666d747b828990979ea5acb3bac1c8cfd6dde4ebf2f900070e151c232a31383f464d545b626970777e858c939aa1a8afb6bdc4cbd2d9e0e7eef5fc030a11181f262d343b424950575e656c737a81888f969da4abb2b9c0c7ced5dce3eaf1f8ff060d141b222930373e454c535a61686f767d848b9299a0a7aeb5bcc3cad1d8dfe6edf4fb020910171e252c333a41484f565d64d2"
+  ],
+  "replies": [
+   {
+    "reply": "00",
+    "capture": false
+   },
+   {
+    "reply": "00",
+    "capture": true
+   },
+   {
+    "reply": "00",
+    "capture": true
+   },
+   {
+    "reply": "00",
+    "capture": true
+   }
+  ],
+  "logs": [
+   "SAVE \"NEWB.BIN\""
+  ],
+  "files_after": {
+   "NEWB.BIN": "030a11181f262d343b424950575e656c737a81888f969da4abb2b9c0c7ced5dce3eaf1f8ff060d141b222930373e454c535a61686f767d848b9299a0a7aeb5bcc3cad1d8dfe6edf4fb020910171e252c333a41484f565d646b727980878e959ca3aab1b8bfc6cdd4dbe2e9f0f7fe050c131a21282f363d444b525960676e757c838a91989fa6adb4bbc2c9d0d7dee5ecf3fa01080f161d242b323940474e555c636a71787f868d949ba2a9b0b7bec5ccd3dae1e8eff6fd040b121920272e353c434a51585f666d747b828990979ea5acb3bac1c8cfd6dde4ebf2f900070e151c232a31383f464d545b626970777e858c939aa1a8afb6bdc4cbd2d9e0e7eef5fc030a11181f262d343b424950575e656c737a81888f969da4abb2b9c0c7ced5dce3eaf1f8ff060d141b222930373e454c535a61686f767d848b9299a0a7aeb5bcc3cad1d8dfe6edf4fb020910171e252c333a41484f565d646b727980878e959ca3aab1b8bfc6cdd4dbe2e9f0f7fe050c131a21282f363d444b525960676e757c838a91989fa6adb4bbc2c9d0d7dee5ecf3fa01080f161d242b323940474e555c636a71787f868d949ba2a9b0b7bec5ccd3dae1e8eff6fd040b121920272e353c434a51585f666d747b828990979ea5acb3bac1c8cfd6dde4ebf2f900070e151c232a31383f464d545b626970777e858c939aa1a8afb6bdc4cbd2d9e0e7eef5fc030a11181f262d343b424950575e656c737a81888f969da4abb2b9c0c7ced5dce3eaf1f8ff060d141b222930373e454c535a61686f767d848b9299a0a7aeb5bcc3cad1d8dfe6edf4fb020910171e252c333a41484f565d64"
+  }
+ },
+ "open_input_and_read": {
+  "files": {
+   "IN.TXT": "4f4e450d0a54574f0d0a5448524545"
+  },
+  "frames": [
+   "030000494e2020202020202e54585401028b",
+   "130215",
+   "140216",
+   "200222",
+   "130215",
+   "040206"
+  ],
+  "replies": [
+   {
+    "reply": "00",
+    "capture": false
+   },
+   {
+    "reply": "004f4e450d0a00f900",
+    "capture": false
+   },
+   {
+    "reply": "0054574f0d0a001100",
+    "capture": false
+   },
+   {
+    "reply": "005448524545007800",
+    "capture": false
+   },
+   {
+    "reply": "00000000",
+    "capture": false
+   },
+   {
+    "reply": "00",
+    "capture": false
+   }
+  ],
+  "logs": [
+   "OPEN \"IN.TXT\" FOR INPUT AS #2",
+   "INPUT #2",
+   "INPUT #2",
+   "INPUT #2",
+   "INPUT #2",
+   "CLOSE #02"
+  ],
+  "files_after": {
+   "IN.TXT": "4f4e450d0a54574f0d0a5448524545"
+  }
+ },
+ "open_output_and_print": {
+  "files": {},
+  "frames": [
+   "0300004f555420202020202e5458540203ce",
+   "150318",
+   "48454c4c4f0074",
+   "150318",
+   "57495448204c460a00f8",
+   "150318",
+   "0d0a17",
+   "04ff03"
+  ],
+  "replies": [
+   {
+    "reply": "00",
+    "capture": false
+   },
+   {
+    "reply": "00",
+    "capture": true
+   },
+   {
+    "reply": "00",
+    "capture": false
+   },
+   {
+    "reply": "00",
+    "capture": true
+   },
+   {
+    "reply": "00",
+    "capture": false
+   },
+   {
+    "reply": "00",
+    "capture": true
+   },
+   {
+    "reply": "00",
+    "capture": false
+   },
+   {
+    "reply": "00",
+    "capture": false
+   }
+  ],
+  "logs": [
+   "OPEN \"OUT.TXT\" FOR OUTPUT AS #3",
+   "PRINT #3",
+   "PRINT #3",
+   "PRINT #3",
+   "CLOSE <All>"
+  ],
+  "files_after": {
+   "OUT.TXT": "48454c4c4f0d0a57495448204c460a"
+  }
+ },
+ "open_append": {
+  "files": {
+   "LOG.TXT": "4f4c440d0a"
+  },
+  "frames": [
+   "0300004c4f4720202020202e5458540304ba",
+   "150419",
+   "4e455700ea",
+   "040408"
+  ],
+  "replies": [
+   {
+    "reply": "00",
+    "capture": false
+   },
+   {
+    "reply": "00",
+    "capture": true
+   },
+   {
+    "reply": "00",
+    "capture": false
+   },
+   {
+    "reply": "00",
+    "capture": false
+   }
+  ],
+  "logs": [
+   "OPEN \"LOG.TXT\" FOR APPEND AS #4",
+   "PRINT #4",
+   "CLOSE #04"
+  ],
+  "files_after": {
+   "LOG.TXT": "4f4c440d0a4e45570d0a"
+  }
+ },
+ "close_and_errors": {
+  "files": {},
+  "frames": [
+   "04ff03",
+   "040509",
+   "130215",
+   "150318",
+   "7e017f",
+   "080109",
+   "0b010c"
+  ],
+  "replies": [
+   {
+    "reply": "00",
+    "capture": false
+   },
+   {
+    "reply": "00",
+    "capture": false
+   },
+   {
+    "reply": "ff",
+    "capture": false
+   },
+   {
+    "reply": "ff",
+    "capture": false
+   },
+   {
+    "reply": "ff00",
+    "capture": false
+   },
+   {
+    "reply": "ff00",
+    "capture": false
+   },
+   {
+    "reply": "ff00",
+    "capture": false
+   }
+  ],
+  "logs": [
+   "CLOSE <All>",
+   "CLOSE #05",
+   "INPUT #2",
+   "File #2 not open",
+   "PRINT #3",
+   "File #3 not open",
+   "Unknown disk command 7E",
+   "Unknown disk command 08",
+   "Unknown disk command 0B"
+  ],
+  "files_after": {}
+ }
+}

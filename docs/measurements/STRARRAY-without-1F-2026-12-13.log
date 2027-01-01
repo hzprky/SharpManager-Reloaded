@@ -1,0 +1,31 @@
+Lauf von STRARRAY.BAS am Arduino-Emulator am 13.12.2026 (Nutzer), Stand ohne Befehl 1F: ERROR 1 IN 90.
+Wichtig: die ROM schreibt A$(1)="A,B" ohne Anführungszeichen (41 2C 42 0D 0A).
+
+Device select: 0x0F
+Device select: 0x20
+Print code: 0x0F
+Device select: 0x41
+Disk command (3 bytes): 04 FF 03
+Disk Command #04 
+CLOSE <All>
+Device select: 0x41
+Disk command (18 bytes): 03 58 3A 53 54 52 41 52 52 20 20 2E 44 41 54 02 02 BE
+Disk Command #03 
+OPEN "STRARR.DAT" FOR OUTPUT AS #2
+Device select: 0x41
+Disk command (3 bytes): 15 02 17
+Disk Command #15 
+PRINT #2
+Disk command (25 bytes): 4F 4E 45 0D 0A 41 2C 42 0D 0A 54 48 52 45 45 0D 0A 46 4F 55 52 0D 0A 00 A1
+Device select: 0x41
+Disk command (3 bytes): 04 02 06
+Disk Command #04 
+CLOSE #02
+Device select: 0x41
+Disk command (18 bytes): 03 58 3A 53 54 52 41 52 52 20 20 2E 44 41 54 01 02 BD
+Disk Command #03 
+OPEN "STRARR.DAT" FOR INPUT AS #2
+Device select: 0x41
+Disk command (3 bytes): 1F 02 21
+Disk Command #1F 
+Unknown disk command 1F

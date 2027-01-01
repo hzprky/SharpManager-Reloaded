@@ -1,0 +1,19 @@
+Messung 3 am 12.12.2026 (Nutzer): STUDCAL.BAS, DEF-A. Antwort auf FF = nur Statusbyte 00 (Versuch 3).
+Schreiben der beiden Dateien: komplett in Ordnung, Dateien mit 1A am Ende (DATA1 37 Bytes). Lesen: ERROR 8 IN 160.
+
+Device select: 0x0F
+Device select: 0x20
+Print code: 0x0F
+Device select: 0x41
+Disk command (18 bytes): 03 58 3A 44 41 54 41 31 20 20 20 2E 20 20 20 01 02 D1
+Disk Command #03 
+OPEN "DATA1" FOR INPUT AS #2
+Device select: 0x41
+Disk command (3 bytes): 20 02 22
+Disk Command #20 
+INPUT #2 (array)
+Disk command (1 bytes): FF
+INPUT # (array): continuation byte FF
+INPUT # (array): experiment 3: answering with the status byte 00 only
+Disk command (0 bytes): -
+INPUT # (array): after the status byte nothing arrived within the firmware wait time

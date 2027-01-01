@@ -1,0 +1,23 @@
+Messung 2 am 12.12.2026 (Nutzer): STUDCAL.BAS, DEF-A, Version mit elementweiser Antwort + Fortsetzungsbyte (Stand 3).
+Ergebnis: A(*) blieb ungefuellt, ERROR 8 nach Element 1.
+
+Device select: 0x0F
+Device select: 0x20
+Print code: 0x0F
+Device select: 0x41
+Disk command (18 bytes): 03 58 3A 44 41 54 41 31 20 20 20 2E 20 20 20 01 02 D1
+Disk Command #03 
+OPEN "DATA1" FOR INPUT AS #2
+Device select: 0x41
+Disk command (3 bytes): 20 02 22
+Disk Command #20 
+INPUT #2 (array)
+Disk command (1 bytes): FF
+INPUT # (array): continuation byte FF
+Arduino: a transfer to the pocket computer failed (timeout, error 1)
+Arduino: the pocket computer accepted only 1 of 8 bytes of the disk reply
+Disk command (0 bytes): -
+INPUT # (array): no continuation byte arrived
+
+Auswertung: Die erste Antwort (8 Bytes, Element 1) nahm der Sharp vollstaendig an und sandte ein Byte FF. Auf die zweite
+Antwort (wieder 8 Bytes) las er nur 1 Byte. Danach kam nichts mehr (kein neuer Select), dann ERROR 8.

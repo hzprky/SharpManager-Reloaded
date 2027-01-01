@@ -1,0 +1,64 @@
+Device select: 0x0F
+Device select: 0x20
+Print code: 0x0F
+Device select: 0x41
+Disk command (3 bytes): 04 FF 03
+Disk Command #04 
+CLOSE <All>
+Device select: 0x41
+Disk command (18 bytes): 03 58 3A 44 41 54 41 31 20 20 20 2E 20 20 20 02 02 D2
+Disk Command #03 
+OPEN "DATA1" FOR OUTPUT AS #2
+Device select: 0x41
+Disk command (3 bytes): 15 02 17
+Disk Command #15 
+PRINT #2
+Disk command (38 bytes): 20 30 2E 20 0D 0A 20 31 2E 20 0D 0A 20 32 2E 20 0D 0A 20 33 2E 20 0D 0A 20 34 2E 20 0D 0A 20 35 2E 20 0D 0A 00 4D
+Device select: 0x41
+Disk command (3 bytes): 04 FF 03
+Disk Command #04 
+CLOSE <All>
+Device select: 0x41
+Disk command (3 bytes): 04 FF 03
+Disk Command #04 
+CLOSE <All>
+Device select: 0x0F
+Device select: 0x20
+Print code: 0x0F
+Device select: 0x0F
+Device select: 0x20
+Print code: 0x0F
+Device select: 0x41
+Disk command (3 bytes): 04 FF 03
+Disk Command #04 
+CLOSE <All>
+Device select: 0x41
+Disk command (18 bytes): 03 58 3A 44 41 54 41 32 20 20 20 2E 20 20 20 02 02 D3
+Disk Command #03 
+OPEN "DATA2" FOR OUTPUT AS #2
+Device select: 0x41
+Disk command (3 bytes): 15 02 17
+Disk Command #15 
+PRINT #2
+Disk command (39 bytes): 20 30 2E 20 0D 0A 20 36 2E 20 0D 0A 20 37 2E 20 0D 0A 20 38 2E 20 0D 0A 20 39 2E 20 0D 0A 20 31 30 2E 20 0D 0A 00 8D
+Device select: 0x41
+Disk command (3 bytes): 04 FF 03
+Disk Command #04 
+CLOSE <All>
+Device select: 0x41
+Disk command (3 bytes): 04 FF 03
+Disk Command #04 
+CLOSE <All>
+Device select: 0x0F
+Device select: 0x20
+Print code: 0x0F
+Device select: 0x41
+Disk command (18 bytes): 03 58 3A 44 41 54 41 31 20 20 20 2E 20 20 20 01 02 D1
+Disk Command #03 
+OPEN "DATA1" FOR INPUT AS #2
+Device select: 0x41
+Disk command (3 bytes): 20 02 22
+Disk Command #20 
+INPUT #2 (array)
+Arduino: printer handshake failed at bit 2 while waiting for BUSY high
+

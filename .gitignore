@@ -1,0 +1,13 @@
+# Python
+__pycache__/
+*.pyc
+linux/.venv/
+# built by setup-linux.sh
+linux/PocketTools/bas2img
+linux/PocketTools/bin2wav
+linux/PocketTools/wav2bin
+linux/PocketTools/*.o
+# editor and system files
+*~
+*.swp
+.DS_Store
